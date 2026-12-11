@@ -31,6 +31,15 @@ let package = Package(
 ```
 
 
+## Contributing
+
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) to learn how
+to report issues and send pull requests, and follow the
+[Code of Conduct](CODE_OF_CONDUCT.md) in all project spaces. Report security
+issues as described in [SECURITY.md](SECURITY.md) instead of opening a public
+issue.
+
+
 ## License
 
 Licensed under [MIT License](LICENSE.txt).  
